@@ -1,0 +1,91 @@
+header{
+    display: flex;
+    
+    
+    
+}
+
+.site_top{
+    font-size: 30px;
+    margin-left: 4%;
+    
+}
+#links{
+    margin-left: 30%;
+    display: flex;
+    gap: 90%;
+    margin-top: 2%;
+    font-size: 20px;
+    }
+
+input{
+    margin-left: 40%;
+    width: 10%;
+    height: 10%;
+    margin-top: 2% ;
+
+
+}
+
+
+img{
+   
+    border-left: 0px;
+    width: 100%;
+    height: 10%;
+    border-left: 0px;
+    
+}
+
+
+
+#lados{
+    display: flex;
+   
+}
+
+
+#lado_esqurdo{
+    width: 30%;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+
+
+#lado_direito{
+    width: 30%;
+    margin-top: 5%;
+    margin-left: 10%;
+    
+    
+}
+
+#card_1{
+    background-color: aqua;
+    height: 60%;
+    width: 150%;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#card_2{
+    background-color: antiquewhite;
+    height: 60%;
+    width: 150%;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+
+
+
+
+
+
+h1{
+    font-size: 400%;
+    color: brown;
+}
+p{
+    font-size: 150%;
+}
